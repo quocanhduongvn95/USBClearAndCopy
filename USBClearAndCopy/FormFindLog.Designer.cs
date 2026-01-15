@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FormFindLog));
             this.listBoxResults = new System.Windows.Forms.ListBox();
             this.btnChoseFoder = new System.Windows.Forms.Button();
             this.label1 = new System.Windows.Forms.Label();
@@ -132,6 +133,7 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.txb_TenFileCanTim);
             this.Controls.Add(this.btnCopyToDesktop);
+            this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "FormFindLog";
             this.Text = "FormFindLog";
             this.Load += new System.EventHandler(this.FormFindLog_Load);
